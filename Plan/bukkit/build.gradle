@@ -22,7 +22,7 @@ dependencies {
 }
 
 compileJava {
-    options.release = 17
+    options.release = 25
 }
 
 processResources {
